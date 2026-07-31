@@ -47,10 +47,10 @@ void loop()
 
   delay(20);
 }
-
+/**
 | HC-05 | ESP32                                              |
 | ----- | -------------------------------------------------- |
 | VCC   | 5V (or 3.3V if your HC-05 breakout supports it)    |
 | GND   | GND                                                |
 | TXD   | GPIO16 (RX2)                                       |
-| RXD   | GPIO17 (TX2, preferably through a voltage divider) |
+| RXD   | GPIO17 (TX2, preferably through a voltage divider) |**/
